@@ -1,0 +1,217 @@
+# CodeDNA
+
+**CodeDNA** is a graph-based logic puzzle game where symbols are connected through predefined relationship rules. Players must decode hidden patterns, fill unknown cells, and reconstruct valid symbol sequences using logic, deduction, and connection maps.
+
+Unlike Sudoku, where numbers represent values, symbols in CodeDNA represent relationships. Every symbol has its own unique "DNA" defined by a network of allowed connections.
+
+---
+
+## Features
+
+* Unique connection-based puzzle mechanics
+* Directional relationship rules
+* Exchange and locked-exchange nodes
+* Blocker nodes for region separation
+* Graph theory and constraint-satisfaction gameplay
+* Procedurally generated infinite puzzles
+* Multiple difficulty levels
+* Educational value in logic and pattern recognition
+
+---
+
+## Core Concepts
+
+### Standard Node (○)
+
+A standard node represents normal relationships between symbols.
+
+Example:
+
+6 → A → 4
+
+Valid:
+
+6 A 4
+
+Invalid:
+
+4 A 6
+
+---
+
+### Directional Node (⊙)
+
+A dotted-circle node is directional.
+
+Values may only follow the arrow direction.
+
+Example:
+
+6 → ⊙A → 4
+
+Valid:
+
+6 A 4
+
+Invalid:
+
+4 A 6
+
+---
+
+### Exchange Node (□)
+
+Two matching square nodes may exchange values.
+
+Example:
+
+□C and □F
+
+The values assigned to C and F can be swapped while maintaining puzzle validity.
+
+---
+
+### Locked Exchange Node (■)
+
+A bold red square is a protected exchange node.
+
+Rules:
+
+* Cannot receive values from another exchange node
+* Can provide its value to another exchange node
+
+Example:
+
+■E → □F
+
+Valid:
+
+E gives value to F
+
+Invalid:
+
+F gives value to E
+
+---
+
+### Blocker Node (0)
+
+The symbol 0 acts as a blocker.
+
+Properties:
+
+* No connections
+* Stops value propagation
+* Separates puzzle regions
+* Cannot connect to any symbol
+
+---
+
+## Puzzle Rules
+
+1. Fill all unknown cells (?).
+2. Follow the Connection Map.
+3. Respect arrow directions.
+4. Reversed relationships are invalid unless explicitly allowed.
+5. Exchange nodes may swap values.
+6. Locked exchange nodes cannot receive values.
+7. Blocker nodes (0) isolate regions.
+8. A puzzle is solved only when all relationships satisfy the Connection Map.
+
+---
+
+## Mathematical Foundation
+
+CodeDNA combines:
+
+* Graph Theory
+* Directed Graphs (Digraphs)
+* Constraint Satisfaction Problems
+* Network Topology
+* Pattern Recognition
+* Logical Deduction
+
+Each puzzle can be represented as:
+
+G = (V, E)
+
+Where:
+
+* V = Symbols (nodes)
+* E = Valid connections (edges)
+
+---
+
+## Game Modes
+
+### Logic Mode
+
+Solve handcrafted puzzles.
+
+### Infinite Mode
+
+Play unlimited procedurally generated puzzles.
+
+### DNA Growth Mode
+
+Watch structures expand according to connection rules.
+
+### Builder Mode
+
+Create custom connection maps and puzzles.
+
+### Multiplayer Mode
+
+Challenge other players with custom puzzles.
+
+---
+
+## Difficulty Levels
+
+* Beginner
+* Intermediate
+* Advanced
+* Expert
+* Master
+
+Difficulty depends on:
+
+* Grid size
+* Number of symbols
+* Number of connections
+* Directional constraints
+* Exchange nodes
+* Blocker nodes
+* Solution uniqueness
+
+---
+
+## Why CodeDNA?
+
+CodeDNA introduces a new puzzle genre where relationships matter more than values.
+
+Players do not simply place numbers—they decode symbolic DNA structures, discover hidden paths, and reconstruct valid networks using logic and deduction.
+
+---
+
+## Future Roadmap
+
+* Mobile App (Android / iOS)
+* Daily Challenges
+* Online Leaderboards
+* AI Puzzle Generator
+* Tournament Mode
+* 3D DNA Networks
+* Educational Graph Theory Mode
+
+---
+
+## License
+
+MIT License
+
+---
+
+### Tagline
+
+**Decode the Pattern. Discover the DNA.**
