@@ -1,0 +1,247 @@
+CodeDNA – Symbol & Gate Reference (v1.0)
+
+Overview
+
+CodeDNA is a graph-based logic puzzle game where players use nodes, links, chains, and gates to decode hidden patterns and complete coding blocks.
+
+A puzzle consists of:
+
+- Nodes
+- Links
+- Chains
+- Gates
+- Coding Blocks
+
+The objective is to analyze the connection map and determine the missing values in the coding block.
+
+---
+
+1. Nodes
+
+Nodes represent symbols, values, or puzzle elements.
+
+Circle Node (○)
+
+Normal node.
+
+Function:
+
+- Stores a value or symbol.
+- Can connect to other nodes.
+
+Print Version:
+
+- Single-line circle.
+
+---
+
+Open Circle Node (◌)
+
+Function:
+
+- Open node.
+- Special restricted node.
+
+Color Version:
+
+- Green circle.
+
+Black & White Version:
+
+- Dotted circle.
+
+---
+
+Square Node (□)
+
+Function:
+
+- Special processing node.
+- Can hold values and perform puzzle-specific operations.
+
+Print Version:
+
+- Single-line square.
+
+---
+
+Open Square Node (⬚)
+
+Function:
+
+- Open square node.
+- Restricted square node.
+
+Color Version:
+
+- Green square.
+
+Black & White Version:
+
+- Dotted square.
+
+---
+
+Closed Square Node (▣)
+
+Function:
+
+- Locked node.
+- May require puzzle conditions to be satisfied before use.
+
+Color Version:
+
+- Red square.
+
+Black & White Version:
+
+- Double-line square.
+
+---
+
+2. Links
+
+A link is a direct connection between two nodes.
+
+Example:
+
+A ─── B
+
+Meaning:
+
+- A and B are connected.
+
+---
+
+3. Chains
+
+A chain is a sequence of connected nodes.
+
+Example:
+
+1 ─ A ─ B ─ 3
+
+Meaning:
+
+- Information may travel through the chain.
+- Relationships can be analyzed through the chain structure.
+
+---
+
+4. Gates
+
+Gates control how information moves through the puzzle.
+
+---
+
+Triangle Gate (△)
+
+Name:
+Triangle Gate
+
+Color Version:
+Yellow Triangle
+
+Function:
+One-way connection.
+
+Example:
+
+A → △ → B
+
+Allowed:
+
+A → B
+
+Blocked:
+
+B → A
+
+Meaning:
+
+- Information can move only in the triangle direction.
+
+---
+
+Diamond Gate (◇)
+
+Name:
+Diamond Gate
+
+Color Version:
+Yellow Diamond
+
+Function:
+Branching or duplication gate.
+
+Example:
+
+  B
+  |
+
+A → ◇
+|
+C
+
+Meaning:
+
+- Information entering the diamond can be distributed to multiple connected paths.
+
+---
+
+5. Coding Block
+
+The coding block is the answer area.
+
+Players use the connection map and gate rules to fill missing values.
+
+Example:
+
+1  A  ?
+A  B  ?
+?  ?  3
+
+Goal:
+Determine all missing symbols using the connection map.
+
+---
+
+6. Black & White Printing Standard
+
+To ensure puzzles remain playable when printed:
+
+Open Nodes
+
+- Use dotted outlines.
+
+Closed Nodes
+
+- Use double outlines.
+
+Normal Nodes
+
+- Use single outlines.
+
+Triangle Gate
+
+- Single-line triangle.
+
+Diamond Gate
+
+- Single-line diamond.
+
+No color is required for solving.
+
+---
+
+7. Core Objective
+
+Players must:
+
+1. Analyze node connections.
+2. Follow link and chain relationships.
+3. Apply gate rules.
+4. Identify valid symbol placements.
+5. Complete the coding block.
+
+This process represents the decoding of a hidden "CodeDNA" pattern.
